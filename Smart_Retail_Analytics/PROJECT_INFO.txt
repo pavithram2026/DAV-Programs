@@ -1,0 +1,3 @@
+Smart Retail Sales & Customer Insights Analytics System
+Starter project for Data Analytics and Visualization.
+Open this folder in VS Code and follow README.md.
